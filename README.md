@@ -1,5 +1,7 @@
 # Alien Shooter 2: Reloaded — Nintendo Switch Port (`AlienShooter2-NX`)
 
+<img width="1280" height="720" alt="2030042920075500" src="https://github.com/user-attachments/assets/8d141a28-65a7-4b50-8f8b-8aaea4185364" />
+
 **English** | [Tiếng Việt](#tiếng-việt)
 
 Native ARM64 static recompilation port of **Alien Shooter 2: Reloaded** (2009, Sigma Team) for **Nintendo Switch** (Atmosphere / libnx / EGL / OpenGL ES / `audout`).
@@ -28,6 +30,7 @@ Native ARM64 static recompilation port of **Alien Shooter 2: Reloaded** (2009, S
   - Built-in **`L + R` Cheat Hotkeys** for quick access during gameplay.
 
 ---
+<img width="1280" height="720" alt="2030042920080300" src="https://github.com/user-attachments/assets/bbdb13ff-94f1-48b9-876e-9918b95c06e2" />
 
 ## Installation (Nintendo Switch)
 
@@ -111,7 +114,10 @@ Hold **L + R** simultaneously, then press:
    ```
    The compiled NRO is output to `switch_build/SD_CARD/switch/alienshooter2/AlienShooter2.nro`.
 
+<img width="1280" height="720" alt="2030042920083400" src="https://github.com/user-attachments/assets/a41b375e-20e8-4d6b-8645-5d758378758c" />
+
 ---
+
 
 ## Tiếng Việt
 
@@ -134,7 +140,7 @@ Bản port **ARM64 native (static recompilation)** của **Alien Shooter 2: Relo
   - Tự động trả về xung mặc định (`1020 MHz / 307 MHz`) khi thoát game.
 - **Điều khiển & âm thanh chuẩn Switch**:
   - Twin-Stick mượt mà, hỗ trợ cảm ứng Handheld, âm thanh `audout` 48 kHz, bàn phím ảo `swkbd` và bộ **phím tắt Cheat `L + R`** tích hợp sẵn.
-
+<img width="1280" height="720" alt="2030042920073600" src="https://github.com/user-attachments/assets/2fea6385-e823-4a5e-9482-98cead5f0de8" />
 ### Hướng dẫn cài đặt trên Nintendo Switch
 1. Tải **`AlienShooter2_Switch_v1.0.0.zip`** ở mục [Releases](../../releases).
 2. Giải nén thư mục `switch/` vào gốc thẻ nhớ SD Switch:
@@ -171,6 +177,8 @@ Bản port **ARM64 native (static recompilation)** của **Alien Shooter 2: Relo
 ---
 
 ## Credits & Acknowledgments
+
+<img width="1280" height="720" alt="2030042920054200" src="https://github.com/user-attachments/assets/35b3dff8-38ae-48b6-9b17-1725ad6db2d3" />
 
 - **Port By Bonano** — Native Nintendo Switch host, EGL/GLES2 integration, `clkrst` clock profiles, `TinyTexCache`, depth-clear sync fix, `audout` audio, Twin-Stick controls, touchscreen, `swkbd`, and cheat hotkeys.
 - **badcats72** — [`alienshooter2-portmaster`](https://github.com/badcats72/alienshooter2-portmaster) runtime foundation.

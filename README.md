@@ -140,8 +140,11 @@ Bản port **ARM64 native (static recompilation)** của **Alien Shooter 2: Relo
   - Tự động trả về xung mặc định (`1020 MHz / 307 MHz`) khi thoát game.
 - **Điều khiển & âm thanh chuẩn Switch**:
   - Twin-Stick mượt mà, hỗ trợ cảm ứng Handheld, âm thanh `audout` 48 kHz, bàn phím ảo `swkbd` và bộ **phím tắt Cheat `L + R`** tích hợp sẵn.
+  
 <img width="1280" height="720" alt="2030042920073600" src="https://github.com/user-attachments/assets/2fea6385-e823-4a5e-9482-98cead5f0de8" />
+
 ### Hướng dẫn cài đặt trên Nintendo Switch
+
 1. Tải **`AlienShooter2_Switch_v1.0.0.zip`** ở mục [Releases](../../releases).
 2. Giải nén thư mục `switch/` vào gốc thẻ nhớ SD Switch:
    ```text
